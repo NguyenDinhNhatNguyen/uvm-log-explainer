@@ -1,5 +1,7 @@
 # UVM Log Explainer
 
+Part of [hw-explainers](https://github.com/NguyenDinhNhatNguyen/hw-explainers), with the other hardware tools and the VS Code extension.
+
 Read UVM simulation logs in your browser. Identical failures are grouped, placed on a time line and linked to the testbench line that reported them. Logs never leave your machine.
 
 **Try it:** https://nguyendinhnhatnguyen.github.io/uvm-log-explainer/
